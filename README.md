@@ -6,7 +6,7 @@ Welcome to my personal portfolio website showcasing my projects, skills, and ach
 
 ## 🌐 Live Demo
 
-👉 (https://manshi057-website.vercel.app/)
+👉 https://manshi057-website.vercel.app/
 
 ---
 
