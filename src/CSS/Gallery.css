@@ -1,0 +1,138 @@
+.gallery-container {
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 🔥 Title Upgrade */
+.gallery-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 35px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+
+  background: linear-gradient(90deg, #00f5ff, #7c3aed);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🔥 Grid Layout */
+.post-feed {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* 🔥 Card - Glass Effect */
+.post-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  transition: all 0.35s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ✨ Hover Glow */
+.post-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.15),
+              0 0 50px rgba(124, 58, 237, 0.1);
+  border: 1px solid rgba(0, 255, 255, 0.4);
+}
+
+/* 🔥 Image */
+.photo-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.photo-item:hover img {
+  transform: scale(1.08);
+}
+
+/* 🔥 Text */
+.text-content {
+  margin-top: 12px;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.desc {
+  font-size: 0.85rem;
+  color: #aaa;
+  line-height: 1.4;
+}
+
+/* 🔥 Zoom Overlay */
+.zoom-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+/* 🔥 Zoom Image */
+.zoom-img {
+  max-width: 90%;
+  max-height: 85vh;
+  border-radius: 14px;
+  box-shadow: 0 0 40px rgba(0, 255, 255, 0.2);
+}
+
+/* 🔥 Buttons */
+.nav-btn,
+.close-btn {
+  position: absolute;
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  transition: 0.3s ease;
+}
+
+.nav-btn:hover,
+.close-btn:hover {
+  background: rgba(0, 255, 255, 0.3);
+}
+
+.nav-btn.left {
+  left: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.nav-btn.right {
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.close-btn {
+  top: 8%;
+  right: 6%;
+}
